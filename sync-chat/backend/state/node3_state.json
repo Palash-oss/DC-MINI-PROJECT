@@ -1,0 +1,23 @@
+{
+  "node_id": "Node3",
+  "view_id": 11,
+  "self_url": "http://localhost:8003",
+  "peer_status": {
+    "http://localhost:8001": {
+      "alive": true,
+      "last_seen": 1777196021.4749417
+    },
+    "http://localhost:8002": {
+      "alive": true,
+      "last_seen": 1777196022.3728745
+    },
+    "http://localhost:8003": {
+      "alive": true,
+      "last_seen": 1777195999.493836
+    }
+  },
+  "state": {
+    "clock": 0,
+    "hold_back_queue": []
+  }
+}
